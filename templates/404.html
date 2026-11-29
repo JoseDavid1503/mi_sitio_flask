@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block title %}404 · Página no encontrada{% endblock %}
+
+{% block content %}
+<section class="panel center-panel">
+  <span class="badge">⚠️ Error HTTP</span>
+  <h1 class="error-code gradient-text">404</h1>
+  <h2>Página no encontrada</h2>
+  <p class="lead">La dirección que buscas no existe o ha sido movida.</p>
+  <div class="hero-actions">
+    <a href="{{ url_for('home') }}" class="btn btn-primary">Volver al inicio</a>
+  </div>
+</section>
+{% endblock %}

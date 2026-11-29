@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+
+{% block title %}Hola {{ nombre }} · FlaskStudio{% endblock %}
+
+{% block content %}
+<section class="panel center-panel">
+  <span class="badge">👋 Ruta dinámica /hola/&lt;nombre&gt;/</span>
+  <h1>¡Hola, <span class="gradient-text">{{ nombre }}</span>!</h1>
+  <p class="lead">
+    Esta vista se ha generado en tiempo real capturando el parámetro <code>{{ nombre }}</code> directamente desde la URL.
+  </p>
+  <div class="hero-actions">
+    <a href="{{ url_for('home') }}" class="btn btn-primary">← Volver al inicio</a>
+  </div>
+</section>
+{% endblock %}

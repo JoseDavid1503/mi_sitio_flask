@@ -1,0 +1,35 @@
+{% extends "layout.html" %}
+
+{% block title %}Inicio · FlaskStudio{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <span class="badge">✨ Python + Flask · En producción</span>
+  <h1>Construyendo la web moderna <span class="gradient-text">de cero a producción</span></h1>
+  <p class="hero-sub">
+    Aplicación web dinámica creada con Flask, plantillas Jinja2 y desplegada en la nube.
+    Rápida, limpia y lista para escalar.
+  </p>
+  <div class="hero-actions">
+    <a href="{{ url_for('saludo', nombre='David') }}" class="btn btn-primary">Probar ruta dinámica →</a>
+    <a href="{{ url_for('contacto') }}" class="btn btn-secondary">Contactar</a>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="section-header">
+    <h2>Cursos disponibles</h2>
+    <p>Lista renderizada dinámicamente desde Python usando bucles en Jinja2.</p>
+  </div>
+
+  <ul class="cards-grid">
+    {% for curso in cursos %}
+      <li class="card">
+        <span class="card-index">0{{ loop.index }}</span>
+        <h3>{{ curso }}</h3>
+        <p>Formación práctica enfocada en proyectos reales y despliegue en entornos de producción.</p>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}

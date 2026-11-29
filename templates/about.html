@@ -1,0 +1,29 @@
+{% extends "layout.html" %}
+
+{% block title %}Acerca de · FlaskStudio{% endblock %}
+
+{% block content %}
+<section class="panel">
+  <span class="badge">⚡ Sobre el proyecto</span>
+  <h1>Acerca de esta aplicación</h1>
+  <p class="lead">
+    Este sitio web nace como práctica de desarrollo backend con Python y Flask,
+    aplicando arquitectura de plantillas reutilizables y despliegue continuo con GitHub y Render.
+  </p>
+
+  <div class="features-grid">
+    <div class="card">
+      <h3>🐍 Backend en Python</h3>
+      <p>Enrutamiento limpio con decoradores <code>@app.route</code> y gestión personalizada de errores HTTP 404.</p>
+    </div>
+    <div class="card">
+      <h3>🧩 Plantillas Jinja2</h3>
+      <p>Herencia de diseño mediante <code>layout.html</code>, variables dinámicas y bucles integrados.</p>
+    </div>
+    <div class="card">
+      <h3>☁️ Despliegue en Render</h3>
+      <p>Servida en producción con <code>gunicorn</code> y actualizaciones automáticas en cada <code>git push</code>.</p>
+    </div>
+  </div>
+</section>
+{% endblock %}
